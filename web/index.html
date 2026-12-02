@@ -113,7 +113,7 @@ function render(){
   document.getElementById('tabTl').classList.toggle('on',view==='timeline');
   if(view==='board')renderBoard();else renderTimeline();
   var vis=visible().length;
-  foot.textContent=tasks.length+' tasks'+(filter?' ('+vis+' match)':'')+'  |  files in tasks/  |  h j k l move  H L move card  n new  e edit  t timeline  ? keys';
+  foot.textContent=tasks.length+' tasks'+(filter?' ('+vis+' match)':'')+'  |  files in tasks/  |  h j k l move  H L move card  n new  e edit  t timeline  ? keys  |  Made by Lumiocraft - https://github.com/lumiocraft';
   var s=main.querySelector('.sel');if(s&&s.scrollIntoView)s.scrollIntoView({block:'nearest',inline:'nearest'});
 }
 
