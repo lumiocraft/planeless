@@ -83,3 +83,7 @@ The server accepts only loopback Host headers, only JSON or CSV bodies on writes
 `go test ./...` runs 15 tests (store, front matter, CSV import, HTTP checks). CI also runs `go vet`, `gofmt` and cross-builds for Linux, macOS and Windows.
 
 MIT licensed.
+
+---
+
+Made by Lumiocraft - https://github.com/lumiocraft
