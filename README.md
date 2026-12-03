@@ -70,6 +70,8 @@ cd planeless && go build -o planeless .
 | / | filter |
 | ? | key help |
 
+Cards also drag between columns with the mouse. Drag is desktop only; on a touch screen use the keys above or open the card and change its column there.
+
 ## Files
 
 Each task is `tasks/<id>.md`:
