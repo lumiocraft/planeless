@@ -4,6 +4,29 @@ A kanban board and a timeline in one binary. Tasks are plain markdown files you 
 
 Planeless is for people who want a board like the big project tools without running one. Point it at a folder and go.
 
+## Start here on Windows
+
+There is no ready-made download yet, so this is the build-once route. It needs Go installed ([go.dev/dl](https://go.dev/dl/), the Windows installer).
+
+1. On the repository page, click the green **Code** button, then **Download ZIP**.
+2. Right-click the ZIP and choose **Extract All**. You get a folder named `planeless-main`.
+3. Open that folder, hold **Shift** and right-click an empty part of it, then choose **Open PowerShell window here** (Windows 11: **Open in Terminal**).
+4. Build it once:
+
+   ```powershell
+   go build -o planeless.exe .
+   ```
+
+5. Start the board:
+
+   ```powershell
+   .\planeless.exe
+   ```
+
+   It prints the address it is serving and opens `http://127.0.0.1:7878`. Your tasks are plain markdown files in `./tasks`; point it at another folder if you prefer.
+
+To close it, stop the PowerShell window with `Ctrl+C`.
+
 ## The problem
 
 Your tasks live in a spreadsheet export. You want a board and a timeline, and you do not want to host anything. Planeless reads the CSV as it is, with its odd headers and statuses, and turns every row into a file.
