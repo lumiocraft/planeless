@@ -6,7 +6,9 @@ Planeless is for people who want a board like the big project tools without runn
 
 ## Start here on Windows
 
-There is no ready-made download yet, so this is the build-once route. It needs Go installed ([go.dev/dl](https://go.dev/dl/), the Windows installer).
+Download `planeless-1.0.0-windows-amd64.zip` from the [latest release](https://github.com/lumiocraft/planeless/releases/latest), unzip it and double-click `planeless.exe`. No Go needed.
+
+Or build it from source, which needs Go installed ([go.dev/dl](https://go.dev/dl/), the Windows installer):
 
 1. On the repository page, click the green **Code** button, then **Download ZIP**.
 2. Right-click the ZIP and choose **Extract All**. You get a folder named `planeless-main`.
